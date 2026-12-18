@@ -1,3 +1,16 @@
+# Clareia — implementação do desafio
+
+O aplicativo está na pasta [`app/`](./app). Frontend em React + TypeScript + Tailwind, API Node.js + Fastify e banco PostgreSQL com Prisma.
+
+- [Como instalar e executar](./app/README.md)
+- [Validação realizada e limitações](./app/VALIDACAO.md)
+
+Esta primeira versão inclui registro por conversa com regras locais, confirmação, edição, exclusão, resumo mensal e categorias. Login, metas e IA externa ainda estão pendentes. Os testes automatizados e o build passaram; a persistência ainda precisa ser validada com PostgreSQL em execução.
+
+---
+
+## Enunciado original do desafio
+
 # 💸 App de Organização de Finanças Pessoais com Vibe Coding
 
 Aprenda a **criar soluções com IA** de forma criativa, guiando ferramentas como o **Copilot** e o **Lovable** com uma comunicação simples e natural. O foco é desenvolver o conceito de um **App de Organização de Finanças Pessoais**, mas, acima de tudo, aprender o **jeito Vibe de programar com IA**.
